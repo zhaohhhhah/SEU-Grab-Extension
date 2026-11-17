@@ -217,4 +217,12 @@ zip -r SEU_Grab_Extension.zip . -x '*.git*' -x '*.DS_Store'
 
 感谢以上项目的作者与贡献者。
 
+## Star History
 
+<a href="https://www.star-history.com/?repos=zhaohhhhah%2Fseu-grab-extension&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zhaohhhhah/seu-grab-extension&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=zhaohhhhah/seu-grab-extension&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=zhaohhhhah/seu-grab-extension&type=date&legend=top-left" />
+ </picture>
+</a>
